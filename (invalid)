@@ -1,0 +1,29 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# IDE 配置
+.idea/
+.vscode/
+
+# 日志和临时文件
+*.log
+logs/
+temp/
+tmp/
+
+# 运行生成的图片和训练结果
+images/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 敏感配置
+.env
